@@ -185,6 +185,26 @@
       flex: 0 0 auto;
     }
 
+    .video-note {
+      margin: 0.35rem 0 0;
+      color: var(--text-muted);
+      font-size: clamp(0.55rem, 1.1vw, 0.8rem);
+      line-height: 1.4;
+      white-space: nowrap;
+    }
+
+    .video-title-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.25rem 0.75rem;
+    }
+
+    .video-title-row .card-title {
+      margin-bottom: 0;
+    }
+
     .btn-control {
       background: var(--card-bg);
       border: 1px solid var(--card-border);
@@ -329,6 +349,7 @@
             <button id="fs3" class="btn-control">⛶ Fullscreen</button>
           </div>
         </div>
+        <p class="video-note">Suggested reading: The Red Tent by Anita Diamant for what life was like for a woman during that time.</p>
       </div>
 
       <!-- Video Card 2 -->
