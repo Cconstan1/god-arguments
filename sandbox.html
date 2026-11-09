@@ -176,7 +176,13 @@
       padding: 0.85rem 1rem;
       display: flex;
       align-items: center;
+      justify-content: space-between;
       gap: 0.75rem;
+    }
+
+    .media-player-box:fullscreen .controls-bar {
+      width: 100%;
+      flex: 0 0 auto;
     }
 
     .btn-control {
@@ -213,6 +219,20 @@
       cursor: pointer;
       height: 6px;
       border-radius: 3px;
+      min-width: 0;
+    }
+
+    .controls-bar input[id^="slider"][type="range"] {
+      max-width: none;
+      flex: 1 1 auto;
+    }
+
+    .controls-bar input[type="range"][aria-label*="Volume"] {
+      width: 6rem;
+      max-width: 6rem;
+      flex: 0 0 6rem;
+      height: 4px;
+      opacity: 0.9;
     }
 
     .tts-controls {
@@ -287,6 +307,33 @@
       <!-- Video Card 1 -->
       <div class="card">
         <div class="card-header-area">
+          <h2 class="card-title">Women, Incubaters for the Seed (Gen. 29)</h2>
+          <div class="card-meta-bar">
+            <span class="badge">Original Segment: 55:14 &ndash; 1:01:26</span>
+            <a href="https://www.youtube.com/watch?v=MnH0SuePVVo" target="_blank" rel="noopener noreferrer" class="yt-link">
+              Watch Full Video on YouTube &nearr;
+            </a>
+          </div>
+        </div>
+
+        <div id="box3" class="media-player-box">
+          <div class="video-wrapper">
+            <div id="player3" class="player-div"></div>
+          </div>
+          <div class="controls-bar">
+            <button id="play3" class="btn-control">Play</button>
+            <span id="time3" class="time-display">00:00 / 06:12</span>
+            <input id="slider3" type="range" class="progress-slider" min="0" max="372" step="0.1" value="0">
+            <button id="mute3" class="btn-control">Mute</button>
+            <input id="volume3" type="range" class="progress-slider" min="0" max="100" step="1" value="100" aria-label="Volume for Women, Incubaters for the Seed">
+            <button id="fs3" class="btn-control">⛶ Fullscreen</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Video Card 2 -->
+      <div class="card">
+        <div class="card-header-area">
           <h2 class="card-title">Theist Ironically Has No Basis for Morality</h2>
           <div class="card-meta-bar">
             <span class="badge">Original Segment: 47:59 &ndash; 50:19</span>
@@ -305,12 +352,13 @@
             <span id="time1" class="time-display">00:00 / 02:20</span>
             <input id="slider1" type="range" class="progress-slider" min="0" max="140" step="0.1" value="0">
             <button id="mute1" class="btn-control">Mute</button>
+            <input id="volume1" type="range" class="progress-slider" min="0" max="100" step="1" value="100" aria-label="Volume for Theist Ironically Has No Basis for Morality">
             <button id="fs1" class="btn-control">⛶ Fullscreen</button>
           </div>
         </div>
       </div>
 
-      <!-- Video Card 2 -->
+      <!-- Video Card 3 -->
       <div class="card">
         <div class="card-header-area">
           <h2 class="card-title">"Should'a bought a Hyundai, but I bought a Toyota"</h2>
@@ -331,6 +379,7 @@
             <span id="time2" class="time-display">00:00 / 03:15</span>
             <input id="slider2" type="range" class="progress-slider" min="0" max="195" step="0.1" value="0">
             <button id="mute2" class="btn-control">Mute</button>
+            <input id="volume2" type="range" class="progress-slider" min="0" max="100" step="1" value="100" aria-label="Volume for Should'a bought a Hyundai, but I bought a Toyota">
             <button id="fs2" class="btn-control">⛶ Fullscreen</button>
           </div>
         </div>
@@ -384,6 +433,20 @@
   <script>
     const clips = [
       {
+        id: 'player3',
+        boxId: 'box3',
+        videoId: 'MnH0SuePVVo',
+        start: 3314,
+        end: 3686,
+        duration: 372, // 6m 12s
+        playBtn: 'play3',
+        timeLabel: 'time3',
+        slider: 'slider3',
+        muteBtn: 'mute3',
+        fsBtn: 'fs3',
+        volumeSlider: 'volume3'
+      },
+      {
         id: 'player1',
         boxId: 'box1',
         videoId: 'RMRBrTk4x1I',
@@ -394,7 +457,8 @@
         timeLabel: 'time1',
         slider: 'slider1',
         muteBtn: 'mute1',
-        fsBtn: 'fs1'
+        fsBtn: 'fs1',
+        volumeSlider: 'volume1'
       },
       {
         id: 'player2',
@@ -407,7 +471,8 @@
         timeLabel: 'time2',
         slider: 'slider2',
         muteBtn: 'mute2',
-        fsBtn: 'fs2'
+        fsBtn: 'fs2',
+        volumeSlider: 'volume2'
       }
     ];
 
@@ -439,6 +504,7 @@
       const muteBtn = document.getElementById(clip.muteBtn);
       const fsBtn = document.getElementById(clip.fsBtn);
       const slider = document.getElementById(clip.slider);
+      const volumeSlider = document.getElementById(clip.volumeSlider);
       const box = document.getElementById(clip.boxId);
 
       // Play / Pause Toggle
@@ -456,11 +522,29 @@
         if (player.isMuted()) {
           player.unMute();
           muteBtn.textContent = 'Mute';
+          if (volumeSlider) {
+            volumeSlider.value = String(Math.max(1, Number(volumeSlider.value) || 100));
+          }
         } else {
           player.mute();
           muteBtn.textContent = 'Unmute';
         }
       });
+
+      // Volume Control
+      if (volumeSlider) {
+        volumeSlider.addEventListener('input', () => {
+          const volume = Number.parseInt(volumeSlider.value, 10);
+          player.setVolume(volume);
+          if (volume === 0) {
+            player.mute();
+            muteBtn.textContent = 'Unmute';
+          } else if (player.isMuted()) {
+            player.unMute();
+            muteBtn.textContent = 'Mute';
+          }
+        });
+      }
 
       // Fullscreen Toggle
       fsBtn.addEventListener('click', () => {
