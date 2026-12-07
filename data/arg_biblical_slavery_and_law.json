@@ -1,0 +1,114 @@
+{
+  "id": "arg_biblical_slavery_and_law",
+  "title": "Biblical Slavery & Old Testament Law Critique",
+  "tier": "B",
+  "starRating": 4.0,
+  "description": "Critique of divine revelation and divine command ethics based on Old and New Testament passages permitting, regulating, and enforcing human slavery.",
+  "nodes": [
+    {
+      "id": "1.0",
+      "parentId": null,
+      "level": 1,
+      "type": "core_argument",
+      "shortLabel": "Biblical Slavery Core",
+      "title": "The Ethical Challenge of Biblical Slavery and Civil Laws",
+      "summary": "Critics highlight specific passages in the Torah and New Testament (such as Exodus 21:20-21, Leviticus 25:44-46, and 1 Peter 2:18) where divine laws explicitly permit owning humans as permanent inherited property, allow physical beating of slaves if they survive a day or two, and command slaves to submit even to harsh masters. Critics argue that a genuinely moral and omnibenevolent God would have explicitly forbidden owning human beings, rather than issuing detailed regulations for chattel slavery while prohibiting minor practices like eating shellfish or breaking the Sabbath.",
+      "status": "active",
+      "summary_5th_grader": "Critics point out that the Bible has rules allowing people to buy, keep, and pass down slaves as property, and even beat them if they don't die right away. They ask: if God gave rules against small things like eating certain foods, why didn't God simply say 'never own another human being'?",
+      "audio_urls": {
+        "female": "audio/arg_biblical_slavery_and_law_1.0_female.mp3",
+        "male": "audio/arg_biblical_slavery_and_law_1.0_male.mp3"
+      }
+    },
+    {
+      "id": "2.0",
+      "parentId": "1.0",
+      "level": 2,
+      "type": "rebuttal",
+      "shortLabel": "Cultural Accommodation",
+      "title": "Cultural Accommodation and Redemptive Trajectory",
+      "summary": "Theistic apologists (such as Paul Copan) defend scripture by arguing that God accommodated the harsh economic realities and ancient Near Eastern cultural structures of the time. Rather than abolishing an indispensable economic safety net overnight, Mosaic law introduced revolutionary humanitarian restraints—such as banning man-stealing/kidnapping (Exodus 21:16), requiring Sabbath rest for servants, granting asylum to runaway slaves (Deuteronomy 23:15), and establishing human equality via the Imago Dei (Genesis 1:27). This set in motion a redemptive trajectory that ultimately inspired Christian abolitionists to eliminate slavery.",
+      "status": "active",
+      "summary_5th_grader": "Religious defenders say that long ago, people became servants to pay off debts or survive poverty. They argue God didn't ban it all at once, but made strict rules to protect servants from cruel treatment, treat them as made in God's image, and start a path toward ending slavery completely over time.",
+      "audio_urls": {
+        "female": "audio/arg_biblical_slavery_and_law_2.0_female.mp3",
+        "male": "audio/arg_biblical_slavery_and_law_2.0_male.mp3"
+      }
+    },
+    {
+      "id": "3.0",
+      "parentId": "2.0",
+      "level": 3,
+      "type": "counter_rebuttal",
+      "shortLabel": "Foreign Slavery & Moral Priority",
+      "title": "Foreign Chattel Slavery & Moral Prioritization",
+      "summary": "Atheist ethicists counter that theistic defenses conflate Hebrew debt servitude with foreign chattel slavery. Leviticus 25:44-46 explicitly allowed Israelites to buy non-Hebrew slaves from surrounding nations, keep them permanently, and bequeath them to children as inherited property. Critics note that an omnipotent God easily banned adultery, murder, idolatry, and shellfish overnight without needing 'cultural accommodation,' demonstrating a clear moral failure in prioritizing ceremonial taboos over the fundamental human right to freedom.",
+      "status": "active",
+      "summary_5th_grader": "Critics counter that while Hebrew servants had protections, foreign slaves could be bought as permanent property forever. They ask why God could ban eating pork or worshiping idols overnight, but couldn't just ban owning people.",
+      "audio_urls": {
+        "female": "audio/arg_biblical_slavery_and_law_3.0_female.mp3",
+        "male": "audio/arg_biblical_slavery_and_law_3.0_male.mp3"
+      }
+    },
+    {
+      "id": "4.0",
+      "parentId": "3.0",
+      "level": 4,
+      "type": "defense",
+      "shortLabel": "Inerrancy vs Core Faith",
+      "title": "Decoupling Core Monotheism from Legal Inerrancy",
+      "summary": "Philosophers like William Lane Craig contend that even if ancient Israelite civil laws reflect flawed, primitive human customs of the Bronze Age, this does not disprove the existence of God or the truth of Christianity. The essential Christian claim rests on the existence of a transcendent Creator and the historical resurrection of Jesus, not on the strict moral perfection or timeless applicability of ancient Near Eastern legal codes.",
+      "status": "active",
+      "summary_5th_grader": "Some philosophers answer that even if ancient laws were written by human beings living in crude ancient times, that doesn't mean God isn't real or that Jesus didn't rise from the dead. Christianity is about God and Jesus, not ancient civil law codes.",
+      "audio_urls": {
+        "female": "audio/arg_biblical_slavery_and_law_4.0_female.mp3",
+        "male": "audio/arg_biblical_slavery_and_law_4.0_male.mp3"
+      }
+    },
+    {
+      "id": "2.1",
+      "parentId": "1.0",
+      "level": 2,
+      "type": "rebuttal",
+      "shortLabel": "New Testament Equality",
+      "title": "New Testament Transformation & Paul's Philemon",
+      "summary": "Theologians argue that New Testament epistles subverted ancient Roman slavery from within by establishing spiritual equality ('there is neither slave nor free in Christ', Galatians 3:28) and commanding masters to treat slaves as beloved brothers (Philemon 1:16). In a Roman Empire where slavery was universal, preaching immediate armed rebellion would have caused catastrophic slaughter, whereas teaching radical spiritual brotherhood undermined the institution at its philosophical root.",
+      "status": "active",
+      "summary_5th_grader": "Theologians argue that in New Testament times, Paul told Christians that in God's eyes, slaves and free people are completely equal brothers and sisters. Trying to start a slave revolt back then would have gotten everyone killed, so they changed people's hearts from the inside instead.",
+      "audio_urls": {
+        "female": "audio/arg_biblical_slavery_and_law_2.1_female.mp3",
+        "male": "audio/arg_biblical_slavery_and_law_2.1_male.mp3"
+      }
+    },
+    {
+      "id": "3.1",
+      "parentId": "2.1",
+      "level": 3,
+      "type": "counter_rebuttal",
+      "shortLabel": "Historical Weaponization",
+      "title": "Historical Weaponization and 1 Peter Mandates",
+      "summary": "Skeptics respond that 1 Peter 2:18 explicitly orders slaves to submit with reverent fear even to harsh and abusive masters, rather than commanding masters to free them. Historically, pro-slavery theologians and slaveholders in the American South used these exact New Testament passages (and published redacted 'Slave Bibles' omitting liberation themes) to justify centuries of brutal chattel slavery, proving that scriptural ambiguity actively enabled human oppression.",
+      "status": "active",
+      "summary_5th_grader": "Critics point out that lines like 'slaves submit to your masters' were actually used for hundreds of years by slave owners in America to force enslaved people to obey. If the Bible had clearly forbidden slavery, slave owners couldn't have used it to justify cruelty.",
+      "audio_urls": {
+        "female": "audio/arg_biblical_slavery_and_law_3.1_female.mp3",
+        "male": "audio/arg_biblical_slavery_and_law_3.1_male.mp3"
+      }
+    },
+    {
+      "id": "2.2",
+      "parentId": "1.0",
+      "level": 2,
+      "type": "synthesis",
+      "shortLabel": "Ethical Evolution Synthesis",
+      "title": "Synthesis: Evolved Ethics vs Scriptural Moral Authority",
+      "summary": "The debate over biblical slavery highlights a fundamental divergence in moral epistemology. While theists argue that Christian theology provided the ultimate conceptual seeds for abolition via human dignity under God, secular humanists conclude that moral progress occurs when society outgrows ancient religious texts using reason, empathy, and secular ethics.",
+      "status": "active",
+      "summary_5th_grader": "In the end, this debate shows two views: one side thinks religious ideas helped people eventually realize everyone has value, while the other side thinks humans made moral progress precisely by outgrowing ancient religious books using reason and empathy.",
+      "audio_urls": {
+        "female": "audio/arg_biblical_slavery_and_law_2.2_female.mp3",
+        "male": "audio/arg_biblical_slavery_and_law_2.2_male.mp3"
+      }
+    }
+  ]
+}

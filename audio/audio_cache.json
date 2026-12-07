@@ -9768,6 +9768,174 @@
           "audio_url": "audio/arg_hitchens_moral_critique_2.2_male.mp3"
         }
       }
+    },
+    "data/arg_biblical_slavery_and_law.json#1.0": {
+      "voices": {
+        "female": {
+          "md5": "17f244104dac18702b77b0f454295247",
+          "audio_url": "audio/arg_biblical_slavery_and_law_1.0_female.mp3"
+        },
+        "male": {
+          "md5": "fc6e1e2be2f45323ad0c0c034e06aae5",
+          "audio_url": "audio/arg_biblical_slavery_and_law_1.0_male.mp3"
+        }
+      }
+    },
+    "data/arg_biblical_slavery_and_law.json#2.0": {
+      "voices": {
+        "female": {
+          "md5": "cbde9d20d6238cfed51980c7576173d4",
+          "audio_url": "audio/arg_biblical_slavery_and_law_2.0_female.mp3"
+        },
+        "male": {
+          "md5": "e4c6190efffa8e3c906bcc3a1e0418ea",
+          "audio_url": "audio/arg_biblical_slavery_and_law_2.0_male.mp3"
+        }
+      }
+    },
+    "data/arg_biblical_slavery_and_law.json#3.0": {
+      "voices": {
+        "female": {
+          "md5": "2ff3ccf5fb77bcd8c5a72a5f8faf3dee",
+          "audio_url": "audio/arg_biblical_slavery_and_law_3.0_female.mp3"
+        },
+        "male": {
+          "md5": "0d3ac0d9917f2b8a1f7893733073d170",
+          "audio_url": "audio/arg_biblical_slavery_and_law_3.0_male.mp3"
+        }
+      }
+    },
+    "data/arg_biblical_slavery_and_law.json#4.0": {
+      "voices": {
+        "female": {
+          "md5": "19c4ad80376000cece409d23171bd046",
+          "audio_url": "audio/arg_biblical_slavery_and_law_4.0_female.mp3"
+        },
+        "male": {
+          "md5": "ac90db12f4e56f7f122c689dc94b10fb",
+          "audio_url": "audio/arg_biblical_slavery_and_law_4.0_male.mp3"
+        }
+      }
+    },
+    "data/arg_biblical_slavery_and_law.json#2.1": {
+      "voices": {
+        "female": {
+          "md5": "5ce99633244ac0d1d9e6a76678f5fc0a",
+          "audio_url": "audio/arg_biblical_slavery_and_law_2.1_female.mp3"
+        },
+        "male": {
+          "md5": "ed4a4008362d31ac98712f97e3e43981",
+          "audio_url": "audio/arg_biblical_slavery_and_law_2.1_male.mp3"
+        }
+      }
+    },
+    "data/arg_biblical_slavery_and_law.json#3.1": {
+      "voices": {
+        "female": {
+          "md5": "962306d510177e66da8db70aeb69a023",
+          "audio_url": "audio/arg_biblical_slavery_and_law_3.1_female.mp3"
+        },
+        "male": {
+          "md5": "b35dda643bcb6dbf8feea2a03ff34d00",
+          "audio_url": "audio/arg_biblical_slavery_and_law_3.1_male.mp3"
+        }
+      }
+    },
+    "data/arg_biblical_slavery_and_law.json#2.2": {
+      "voices": {
+        "female": {
+          "md5": "1ffe1bcd6480d0960203927c5e08f428",
+          "audio_url": "audio/arg_biblical_slavery_and_law_2.2_female.mp3"
+        },
+        "male": {
+          "md5": "d97111c717ecc30766e07e0f29b381f5",
+          "audio_url": "audio/arg_biblical_slavery_and_law_2.2_male.mp3"
+        }
+      }
+    },
+    "data/arg_biblical_sexual_ethics.json#1.0": {
+      "voices": {
+        "female": {
+          "md5": "73bf2d01aa510f38cc4113b3eac2f21a",
+          "audio_url": "audio/arg_biblical_sexual_ethics_1.0_female.mp3"
+        },
+        "male": {
+          "md5": "11919c5019a85fdecc63ee3764a5e1a5",
+          "audio_url": "audio/arg_biblical_sexual_ethics_1.0_male.mp3"
+        }
+      }
+    },
+    "data/arg_biblical_sexual_ethics.json#2.0": {
+      "voices": {
+        "female": {
+          "md5": "9960d70be4972b47a992b7abc733dec1",
+          "audio_url": "audio/arg_biblical_sexual_ethics_2.0_female.mp3"
+        },
+        "male": {
+          "md5": "43f2183f74d8565878dc14bf092fc1bd",
+          "audio_url": "audio/arg_biblical_sexual_ethics_2.0_male.mp3"
+        }
+      }
+    },
+    "data/arg_biblical_sexual_ethics.json#2.1": {
+      "voices": {
+        "female": {
+          "md5": "8c1d1c41c2b86d15468b2f92520e1502",
+          "audio_url": "audio/arg_biblical_sexual_ethics_2.1_female.mp3"
+        },
+        "male": {
+          "md5": "159caf7d5f4fd2a803bb7d57f94003f3",
+          "audio_url": "audio/arg_biblical_sexual_ethics_2.1_male.mp3"
+        }
+      }
+    },
+    "data/arg_biblical_sexual_ethics.json#3.0": {
+      "voices": {
+        "female": {
+          "md5": "989aab871be65dfa130c19f6f1469317",
+          "audio_url": "audio/arg_biblical_sexual_ethics_3.0_female.mp3"
+        },
+        "male": {
+          "md5": "c48ba8e0304d17a238cb9f46c702fe71",
+          "audio_url": "audio/arg_biblical_sexual_ethics_3.0_male.mp3"
+        }
+      }
+    },
+    "data/arg_biblical_sexual_ethics.json#3.1": {
+      "voices": {
+        "female": {
+          "md5": "741755491dd9b3f85c4be299bbb24e3d",
+          "audio_url": "audio/arg_biblical_sexual_ethics_3.1_female.mp3"
+        },
+        "male": {
+          "md5": "f5c8eec1173c7efc47cd0489e3cdf2cd",
+          "audio_url": "audio/arg_biblical_sexual_ethics_3.1_male.mp3"
+        }
+      }
+    },
+    "data/arg_biblical_sexual_ethics.json#4.0": {
+      "voices": {
+        "female": {
+          "md5": "35ee9f5be1f88df657c56e5af949a8a1",
+          "audio_url": "audio/arg_biblical_sexual_ethics_4.0_female.mp3"
+        },
+        "male": {
+          "md5": "91cc1d414f0dbc81fade605dee33d4df",
+          "audio_url": "audio/arg_biblical_sexual_ethics_4.0_male.mp3"
+        }
+      }
+    },
+    "data/arg_biblical_sexual_ethics.json#2.2": {
+      "voices": {
+        "female": {
+          "md5": "91d83e11cbc0c91c974cc59774153e88",
+          "audio_url": "audio/arg_biblical_sexual_ethics_2.2_female.mp3"
+        },
+        "male": {
+          "md5": "96fd831f1c01536d8713ad27582e2e38",
+          "audio_url": "audio/arg_biblical_sexual_ethics_2.2_male.mp3"
+        }
+      }
     }
   }
 }

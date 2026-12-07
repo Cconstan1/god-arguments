@@ -1,0 +1,114 @@
+{
+  "id": "arg_biblical_sexual_ethics",
+  "title": "Biblical Sexual Ethics, Rape Laws & Treatment of Women",
+  "tier": "D",
+  "starRating": 3.5,
+  "description": "Old Testament legal codes regarding rape, virgin bride-prices, war captives, and patriarchal ownership challenge claims of divine moral perfection and timeless divine revelation.",
+  "nodes": [
+    {
+      "id": "1.0",
+      "parentId": null,
+      "level": 1,
+      "type": "core_argument",
+      "shortLabel": "Biblical Sexual Ethics Core",
+      "title": "Old Testament Sexual Laws & Moral Degradation of Women",
+      "summary": "Critics highlight specific Old Testament laws regarding sexual violence and women's legal status—such as Exodus 22:16–17 and Deuteronomy 22:28–29 (where raping/seducing an unbetrothed virgin requires paying a bride-price to her father and marrying her without divorce), Deuteronomy 21:10–14 and Numbers 31 (taking virgin female war captives as wives/property in ancient conquest), and Judges 21 (abducting virgins to preserve a tribe). Critics contend that treating sexual violence as a property infraction against a woman's father or husband, while denying women equal bodily autonomy, undermines the claim that the Bible reflects the perfect, timeless moral character of God.",
+      "status": "active",
+      "summary_5th_grader": "Critics point to laws in the Old Testament where women were treated as property. For example, if a man harmed an unmarried woman, he had to pay her father money and marry her. Critics ask why a loving, perfect God wouldn't simply protect women's rights and forbid hurting them.",
+      "audio_urls": {
+        "female": "audio/arg_biblical_sexual_ethics_1.0_female.mp3",
+        "male": "audio/arg_biblical_sexual_ethics_1.0_male.mp3"
+      }
+    },
+    {
+      "id": "2.0",
+      "parentId": "1.0",
+      "level": 2,
+      "type": "rebuttal",
+      "shortLabel": "Ancient Cultural Regulation",
+      "title": "Apologetic Defense: Restraining Ancient Patriarchal Harm",
+      "summary": "Theistic apologists (such as Paul Copan) argue that Mosaic civil laws were progressive regulations designed to restrain and reform an existing Bronze Age patriarchal culture rather than endorse it. In ancient agrarian societies where an unmarried, non-virgin woman faced financial ruin and destitution, requiring a perpetrator to pay a permanent bride-price and provide lifelong economic support was an ancient legal protection. Furthermore, compared to neighboring Near Eastern legal codes, Mosaic law provided unprecedented rights to female war captives by requiring a month of public mourning, prohibiting foreign resale, and conferring full marital status.",
+      "status": "active",
+      "summary_5th_grader": "Religious thinkers explain that thousands of years ago, women had no way to earn money or survive on their own. The ancient laws were made to force men to take care of women financially so they wouldn't starve, improving on even harsher laws in surrounding ancient countries.",
+      "audio_urls": {
+        "female": "audio/arg_biblical_sexual_ethics_2.0_female.mp3",
+        "male": "audio/arg_biblical_sexual_ethics_2.0_male.mp3"
+      }
+    },
+    {
+      "id": "2.1",
+      "parentId": "1.0",
+      "level": 2,
+      "type": "rebuttal",
+      "shortLabel": "New Testament Imago Dei",
+      "title": "New Testament Elevation & Universal Human Dignity",
+      "summary": "Christian ethicists argue that the full trajectory of biblical revelation progressively elevates women, rooted in the foundational premise that both men and women are created in the Image of God (Genesis 1:27). In the New Testament, Jesus radically broke first-century patriarchal taboos by teaching female disciples, validating female witnesses to his resurrection, and establishing high standards of marital fidelity (prohibiting objectification and arbitrary divorce in Matthew 5). Paul similarly declared equal spiritual standing in Galatians 3:28 ('neither male nor female; for you are all one in Christ Jesus').",
+      "status": "active",
+      "summary_5th_grader": "Theologians highlight that Jesus treated women with great respect, listened to them, and chose them as the first witnesses to his resurrection. Paul taught that in God's eyes, men and women have equal worth.",
+      "audio_urls": {
+        "female": "audio/arg_biblical_sexual_ethics_2.1_female.mp3",
+        "male": "audio/arg_biblical_sexual_ethics_2.1_male.mp3"
+      }
+    },
+    {
+      "id": "3.0",
+      "parentId": "2.0",
+      "level": 3,
+      "type": "counter_rebuttal",
+      "shortLabel": "Moral Arbitrariness & Taboos",
+      "title": "The Arbitrariness of Progressive Accommodation",
+      "summary": "Skeptics counter that the 'cultural accommodation' defense fails when evaluated alongside other Mosaic commands. God explicitly prohibited ceremonial taboos (eating shellfish, wearing mixed fabrics, or breaking the Sabbath) overnight under penalty of death without making 'cultural concessions.' Skeptics argue it is morally incoherent for an omnipotent, perfectly good deity to strictly ban minor dietary or ritual habits while merely 'regulating' forced marriage, sexual captivity, and the legal subordination of women.",
+      "status": "active",
+      "summary_5th_grader": "Skeptics reply: If God could instantly ban eating shellfish or working on Saturdays under penalty of death, why couldn't God instantly ban hurting women and taking female war captives? It doesn't make sense to strictly ban small rules while only 'slowing down' bad treatment of women.",
+      "audio_urls": {
+        "female": "audio/arg_biblical_sexual_ethics_3.0_female.mp3",
+        "male": "audio/arg_biblical_sexual_ethics_3.0_male.mp3"
+      }
+    },
+    {
+      "id": "3.1",
+      "parentId": "2.1",
+      "level": 3,
+      "type": "counter_rebuttal",
+      "shortLabel": "Subjugation Verses",
+      "title": "New Testament Patriarchy & Historical Weaponization",
+      "summary": "Critics point out that New Testament epistles also contain passages enforcing female subjugation—instructing women to remain silent in churches (1 Corinthians 14:34), forbidding women to teach or hold authority over men (1 Timothy 2:12), and commanding wives to submit in everything to their husbands (Ephesians 5:22–24, Colossians 3:18). Skeptics note that throughout history, these texts were weaponized to deny women equal legal rights, education, and bodily autonomy.",
+      "status": "active",
+      "summary_5th_grader": "Critics note that even in the New Testament, verses tell women to be silent in church and submit to their husbands. For centuries, people used these verses to keep women from voting, working, or having equal rights.",
+      "audio_urls": {
+        "female": "audio/arg_biblical_sexual_ethics_3.1_female.mp3",
+        "male": "audio/arg_biblical_sexual_ethics_3.1_male.mp3"
+      }
+    },
+    {
+      "id": "4.0",
+      "parentId": "3.0",
+      "level": 4,
+      "type": "defense",
+      "shortLabel": "Decoupling Inerrancy",
+      "title": "Philosophical Decoupling of Inerrancy from Monotheism",
+      "summary": "Philosophers such as William Lane Craig contend that moral difficulties in ancient Israelite legal texts do not disprove Christianity or God's existence. The truth of Christianity depends on whether God exists and whether Jesus rose from the dead—not on the theological doctrine of strict biblical inerrancy. If ancient civil codes reflect the human cultural limitations of ancient Near Eastern authors rather than eternal divine decrees, the essential claims of monotheism and the resurrection remain intact.",
+      "status": "active",
+      "summary_5th_grader": "Philosophers like William Lane Craig say that even if ancient laws written by humans were flawed, it doesn't mean God doesn't exist or that Jesus didn't rise from the dead. Christianity doesn't depend on every ancient law being perfect.",
+      "audio_urls": {
+        "female": "audio/arg_biblical_sexual_ethics_4.0_female.mp3",
+        "male": "audio/arg_biblical_sexual_ethics_4.0_male.mp3"
+      }
+    },
+    {
+      "id": "2.2",
+      "parentId": "1.0",
+      "level": 2,
+      "type": "synthesis",
+      "shortLabel": "Secular Moral Evolution",
+      "title": "Evolved Human Rights vs. Static Divine Command",
+      "summary": "Secular ethicists synthesize this debate by demonstrating that human moral progress occurs through critical reasoning, empathy, and open revision, whereas dogmatic systems struggle to revise outdated ancient texts. As secular humanism recognized bodily autonomy and equal rights as axiomatic, society outgrew Bronze Age sexual laws. This highlights that human moral intuition evaluates religious texts—not the other way around.",
+      "status": "active",
+      "summary_5th_grader": "Secular ethicists conclude that our understanding of fairness and equality grows as humans learn and care more about each other. We use our own natural sense of right and wrong to judge ancient books, which is why we know today that women deserve total equality.",
+      "audio_urls": {
+        "female": "audio/arg_biblical_sexual_ethics_2.2_female.mp3",
+        "male": "audio/arg_biblical_sexual_ethics_2.2_male.mp3"
+      }
+    }
+  ]
+}

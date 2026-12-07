@@ -131,7 +131,7 @@
                     <div class="flex h-10 w-10 items-center justify-center rounded-xl border border-teal-400/30 bg-teal-400/10 text-teal-300"><i class="fa-solid fa-network-wired"></i></div>
                     <div>
                         <h1 class="text-base font-bold text-slate-100 sm:text-lg">Master Argument Map</h1>
-                        <p class="text-[11px] text-slate-400">75 arguments across the theist and atheist dialectic</p>
+                        <p class="text-[11px] text-slate-400">77 arguments across the theist and atheist dialectic</p>
                      </div>
                 </div>
                 <div class="relative w-full sm:w-72">
@@ -155,9 +155,9 @@
             </div>
             <div class="mx-auto mt-3 flex max-w-[1600px] flex-wrap items-center gap-2">
                 <div id="sideFilters" class="flex rounded-lg border border-slate-800 bg-slate-900/70 p-1 text-xs">
-                    <button data-side="all" class="filter-button rounded-md bg-teal-600 px-3 py-1.5 font-semibold text-white">All (75)</button>
+                    <button data-side="all" class="filter-button rounded-md bg-teal-600 px-3 py-1.5 font-semibold text-white">All (77)</button>
                     <button data-side="theist" class="filter-button rounded-md px-3 py-1.5 text-slate-400 hover:bg-slate-800">Theistic (40)</button>
-                    <button data-side="atheist" class="filter-button rounded-md px-3 py-1.5 text-slate-400 hover:bg-slate-800">Atheistic (35)</button>
+                    <button data-side="atheist" class="filter-button rounded-md px-3 py-1.5 text-slate-400 hover:bg-slate-800">Atheistic (37)</button>
                 </div>
                 <select id="domainFilter" class="rounded-lg border border-slate-800 bg-slate-900/70 px-3 py-2 text-xs text-slate-300 outline-none focus:border-teal-400">
                     <option value="all">All domains</option>
@@ -2431,7 +2431,7 @@
             try {
                 setupSettingsModal();
                 setupFifthGradeMode();
-                const response = await fetch('./arguments_index.json');
+                const response = await fetch('./data/arguments_index-v5.json');
                 if (!response.ok) {
                     throw new Error(`Failed to load argument index: ${response.status} ${response.statusText}`);
                 }
